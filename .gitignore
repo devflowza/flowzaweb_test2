@@ -34,5 +34,9 @@ next-env.d.ts
 .vercel
 .turbo
 
-# local agent tooling
-.claude/
+# local agent tooling — shared settings, rules, commands and skills are tracked
+.claude/*
+!.claude/settings.json
+!.claude/rules/
+!.claude/commands/
+!.claude/skills/
